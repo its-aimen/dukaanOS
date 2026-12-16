@@ -1,0 +1,19 @@
+# secrets
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / frontend
+node_modules/
+dist/
+
+# editor and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
